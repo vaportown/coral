@@ -1,3 +1,5 @@
+> **Retired 2026-12-09:** coral was Oh's Board; Oh is retired and [Vapor](https://github.com/vaportown/vapor) replaces it.
+
 # Coral
 
 Coral is a small library for apps that run on your own Mac and keep their data there. It gives a Bun program a SQLite store that copies itself before each schema upgrade, a web server that only this Mac can reach, a dark React UI kit, and a runtime for small apps that agents write for the person.
