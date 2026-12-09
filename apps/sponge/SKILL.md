@@ -101,7 +101,7 @@ oh-board app logs reading-queue              # when the person says it misbehave
 
 ```sh
 oh-board note "The release job reads the site from main when it publishes, not when it starts, so merge the copy first."
-oh-board note --global "host-run queues heavy checks; run broad suites through it, not directly."
+oh-board note --global "Dev servers bind to 127.0.0.1 on a free port; never assume a fixed port is free."
 ```
 
 A good note is a fact the next session would otherwise spend time finding: a decision and its reason, a trap, where something lives, a command that works. Write one to three sentences that make sense without this conversation; the first line is its title. A note belongs to the repository you are in; `--global` is for facts about the Mac. For a fact that changes, such as which release a fix ships in, name the note with `--as NAME`: a later note to the same name takes its place.
